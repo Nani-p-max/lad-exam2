@@ -1,0 +1,40 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	font-family: Arial, sans-serif;
+	background: #f5f7fb;
+}
+
+#root {
+	min-height: 100vh;
+}
+
+.page {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	text-align: center;
+	padding: 20px;
+}
+
+.page button {
+	padding: 8px 14px;
+	margin: 0 6px;
+	cursor: pointer;
+}
+
+.page a {
+	color: #1f4ecf;
+	text-decoration: none;
+}
+
+.page a:hover {
+	text-decoration: underline;
+}
